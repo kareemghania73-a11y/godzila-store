@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godzila Store</title>
+  <meta name="description" content="Godzila Store - شحن شدات ببجي بأفضل الأسعار" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="topbar">
+    <div class="logo-wrap">
+      <img src="logo.jpg" alt="Godzila Store Logo" class="logo">
+      <div class="brand-text">
+        <h1>Godzila Store</h1>
+        <p>شحن شدات ببجي بأفضل الأسعار ⚡</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- البانر -->
+  <section class="hero">
+    <h2>🔥 أرخص أسعار PUBG UC في مصر</h2>
+    <p>شحن سريع • دفع فودافون كاش • تنفيذ سهل</p>
+  </section>
+
+  <!-- المحتوى -->
+  <main class="layout">
+    
+    <!-- المنتجات -->
+    <section class="products-section">
+      <h2 class="section-title">الباقات المتاحة</h2>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <!-- السلة -->
+    <aside class="cart">
+      <h3>🛒 السلة</h3>
+      <div id="cart"></div>
+
+      <div class="total-box">
+        <h4 id="total">الإجمالي: 0 جنيه</h4>
+      </div>
+
+      <button class="checkout-btn" onclick="openPay()">إتمام الطلب</button>
+    </aside>
+  </main>
+
+  <!-- صندوق الدفع -->
+  <div id="paybox" class="paybox">
+    <div class="paybox-content">
+      <button class="close-x" onclick="closePay()">×</button>
+      <h3>💳 إتمام الطلب</h3>
+
+      <div class="pay-note">
+        <p>حوّل قيمة الطلب على رقم فودافون كاش التالي:</p>
+        <div class="vodafone-number">01020815718</div>
+      </div>
+
+      <input id="pubgId" type="text" placeholder="🎮 اكتب PUBG ID" />
+      <input id="senderNumber" type="text" placeholder="📱 رقم اللي حوّل منه" />
+      <textarea id="customerInfo" placeholder="📝 اكتب بياناتك أو ملاحظاتك"></textarea>
+
+      <label class="upload-label">📷 أضف صورة التحويل</label>
+      <input id="paymentImage" type="file" accept="image/*" />
+
+      <button class="pay-btn" onclick="sendOrder()">ادفع الآن</button>
+      <p class="small-note">بعد الضغط هيفتح واتساب عندك برسالة جاهزة بكل البيانات لإرسالها لنا</p>
+    </div>
+  </div>
+
+  <!-- إشعار -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
