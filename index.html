@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godzila Store</title>
+  <meta name="description" content="Godzila Store - شحن ألعاب وعملات بأفضل الأسعار" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blur bg1"></div>
+  <div class="bg-blur bg2"></div>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Godzila Store</h1>
+        <p class="subtitle">شحن ألعاب وعملات بأفضل الأسعار ⚡</p>
+        <div class="hero-badges">
+          <span>شحن سريع</span>
+          <span>فودافون كاش</span>
+          <span>تنفيذ سهل</span>
+        </div>
+      </div>
+
+      <div class="hero-logo">
+        <img src="logo.jpg" alt="Godzila Store Logo">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="games-section glass">
+      <div class="section-head">
+        <h2>اختر القسم</h2>
+        <p>اختر اللعبة أو الخدمة اللي عايز تشحنها</p>
+      </div>
+
+      <div class="games-tabs">
+        <button class="game-tab active" onclick="selectGame('pubg', this)">PUBG</button>
+        <button class="game-tab" onclick="selectGame('fc', this)">EA FC</button>
+        <button class="game-tab" onclick="selectGame('ff', this)">Free Fire</button>
+        <button class="game-tab" onclick="selectGame('cod', this)">Call of Duty</button>
+        <button class="game-tab" onclick="selectGame('tiktok', this)">TikTok</button>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="ابحث عن باقة أو سعر..." oninput="renderProducts()">
+      </div>
+    </section>
+
+    <section class="products-section glass">
+      <div class="section-head products-head">
+        <div>
+          <h2 id="gameTitle">باقات PUBG UC</h2>
+          <p id="gameMeta">عدد الباقات: 0</p>
+        </div>
+      </div>
+
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <section class="cart-section glass">
+      <div class="section-head">
+        <h2>السلة 🛒</h2>
+        <p>راجع طلبك قبل الدفع</p>
+      </div>
+
+      <div id="cart" class="cart-list"></div>
+
+      <div class="cart-footer">
+        <div id="total" class="total">الإجمالي: 0 جنيه</div>
+        <button class="pay-main-btn" onclick="openPay()">إتمام الدفع</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- نافذة الدفع -->
+  <div id="paybox" class="pay-overlay">
+    <div class="pay-modal">
+      <button class="close-pay" onclick="closePay()">×</button>
+
+      <h2 id="payTitle">💳 إتمام الطلب</h2>
+
+      <div class="payment-note">
+        <p>حوّل المبلغ على رقم فودافون كاش ده:</p>
+        <div class="vodafone-box">
+          <span id="vodafoneNumber">01020815718</span>
+          <button onclick="copyVodafone()">نسخ الرقم</button>
+        </div>
+      </div>
+
+      <div id="dynamicFields" class="dynamic-fields"></div>
+
+      <div class="upload-box">
+        <label for="paymentImage">📷 صورة التحويل</label>
+        <input type="file" id="paymentImage" accept="image/*" />
+        <small>مهم: صورة التحويل مش بتتبعت تلقائي في الواتساب من الموقع، هيتم فتح واتساب بالنص الجاهز وأنت تبعت الصورة يدويًا هناك</small>
+      </div>
+
+      <button class="send-order-btn" onclick="sendOrder()">إرسال الطلب على واتساب</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

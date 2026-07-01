@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة إدارة Godzila Store</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <div class="admin-container">
+    <h1>⚙️ لوحة إدارة Godzila Store</h1>
+    <p>من هنا تقدر تعدل الأسعار والباقات بسهولة وتحفظها على الموقع</p>
+
+    <div class="top-actions">
+      <label>اختر اللعبة:</label>
+      <select id="gameSelect" onchange="loadGameProducts()">
+        <option value="pubg">PUBG</option>
+        <option value="fc">EA Sports FC</option>
+        <option value="ff">Free Fire</option>
+        <option value="cod">Call of Duty</option>
+        <option value="tiktok">TikTok</option>
+      </select>
+    </div>
+
+    <div id="productsEditor" class="products-editor"></div>
+
+    <div class="admin-buttons">
+      <button onclick="addNewProduct()" class="add-btn">➕ إضافة باقة جديدة</button>
+      <button onclick="saveProducts()" class="save-btn">💾 حفظ التعديلات</button>
+      <button onclick="resetProducts()" class="reset-btn">♻️ رجوع للأسعار الأصلية</button>
+    </div>
+
+    <div class="admin-links">
+      <a href="index.html">⬅️ الرجوع للموقع</a>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

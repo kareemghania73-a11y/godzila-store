@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top right, rgba(255, 0, 76, 0.15), transparent 25%),
+    radial-gradient(circle at top left, rgba(0, 174, 255, 0.12), transparent 25%),
+    linear-gradient(180deg, #07070b 0%, #0b0b12 45%, #060609 100%);
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.admin-container {
+  max-width: 1100px;
+  margin: auto;
+  background: rgba(15, 15, 25, 0.95);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 34px;
+}
+
+p {
+  color: #d0d0e0;
+}
+
+.top-actions {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+select {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.products-editor {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: 1fr 180px 80px;
+  gap: 12px;
+  align-items: center;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.product-row input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.delete-btn {
+  border: none;
+  background: linear-gradient(90deg, #ff335f, #ff004c);
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.admin-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.admin-buttons button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 20px;
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.add-btn {
+  background: linear-gradient(90deg, #00c853, #00aefb);
+}
+
+.save-btn {
+  background: linear-gradient(90deg, #ff9800, #ff004c);
+}
+
+.reset-btn {
+  background: linear-gradient(90deg, #7b1fa2, #00aefb);
+}
+
+.admin-links {
+  margin-top: 25px;
+}
+
+.admin-links a {
+  color: #7cf9b8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .product-row {
+    grid-template-columns: 1fr;
+  }
+}
